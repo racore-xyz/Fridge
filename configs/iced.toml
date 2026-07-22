@@ -1,0 +1,18 @@
+key = "iced"
+model_id = "loaiabdalslam/SLM-FRIDGE-ICED-0.5B-32BQWEN"
+revision = "49ce09a7723d2fea31e5987f5101d71888f32e5f"
+dtype = "float16"
+context_length = 32768
+
+[generation]
+max_new_tokens = 128
+temperature = 0.7
+top_p = 0.9
+seed = 42
+
+[reported_method]
+student_base = "Qwen/Qwen2.5-0.5B"
+teacher_base = "Qwen/Qwen2.5-32B"
+teacher_instruct = "Qwen/Qwen2.5-32B-Instruct"
+name = "Cross-Dimensional Manifold Projection (CDMP)"
+

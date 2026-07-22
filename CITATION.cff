@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this framework, cite the model author and the exact checkpoint revision."
+title: "FRIDGE SLM Lab"
+type: software
+version: 0.1.0
+date-released: 2026-07-22
+authors:
+  - family-names: Abdalslam
+    given-names: Loai
+repository-code: "https://huggingface.co/loaiabdalslam/models"
+license: Apache-2.0
+

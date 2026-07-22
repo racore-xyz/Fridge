@@ -1,0 +1,21 @@
+key = "qsp"
+model_id = "loaiabdalslam/QSP22M-FRIDGEv3"
+revision = "bea5a0cc2c551b0f0a4351b6603af0b542a814fe"
+dtype = "float32"
+context_length = 131072
+
+[generation]
+max_new_tokens = 128
+temperature = 0.7
+top_p = 0.9
+seed = 42
+
+[reported_method]
+teacher = "Qwen/Qwen2.5-0.5B"
+hidden_size = 128
+layers = 8
+intermediate_size = 1024
+kronecker_rank = 4
+distillation_temperature = 2.0
+distillation_alpha = 0.7
+

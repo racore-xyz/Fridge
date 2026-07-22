@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "provenance": {
+    "status": "creator-reported; not independently reproduced by this repository",
+    "captured_at": "2026-07-22",
+    "iced_model_card_revision": "49ce09a7723d2fea31e5987f5101d71888f32e5f",
+    "qsp_model_card_revision": "bea5a0cc2c551b0f0a4351b6603af0b542a814fe",
+    "image_sources": [
+      "assets/iced-benchmark.png",
+      "assets/qsp-benchmark.png"
+    ]
+  },
+  "models": {
+    "iced": {
+      "model_id": "loaiabdalslam/SLM-FRIDGE-ICED-0.5B-32BQWEN",
+      "results": {
+        "mmlu_accuracy_5shot": 47.59,
+        "arc_challenge_accuracy": 29.01,
+        "arc_challenge_normalized_accuracy": 32.76,
+        "gsm8k_exact_match_5shot": 35.33,
+        "hellaswag_accuracy": 40.68,
+        "hellaswag_normalized_accuracy": 52.18,
+        "truthfulqa_mc2_accuracy": 39.77,
+        "winogrande_accuracy": 56.51,
+        "piqa_accuracy": 82.1,
+        "siqa_accuracy": 52.5,
+        "commonsenseqa_accuracy": 73.1,
+        "openbookqa_accuracy": 32.0
+      },
+      "notes": "First eight values are in the Hub card when available; PIQA, SIQA, CommonsenseQA and OpenBookQA are transcribed from the supplied benchmark image."
+    },
+    "qsp": {
+      "model_id": "loaiabdalslam/QSP22M-FRIDGEv3",
+      "results": {
+        "mmlu_accuracy_0shot": 22.95,
+        "arc_challenge_accuracy_0shot": 20.82,
+        "arc_challenge_normalized_accuracy_0shot": 25.85,
+        "gsm8k_exact_match_5shot": 0.0,
+        "hellaswag_accuracy_0shot": 25.76,
+        "hellaswag_normalized_accuracy_0shot": 25.11,
+        "winogrande_accuracy_0shot": 48.78,
+        "truthfulqa_mc2_accuracy_0shot": 49.35
+      },
+      "notes": "Transcribed from the supplied QSP benchmark image; the current Hub card has no model-index entries."
+    }
+  }
+}
+
